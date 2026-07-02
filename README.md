@@ -1,8 +1,8 @@
 # Tekoga
 
-> Tu próximo hogar, sin salir del tuyo.
+> Vender el martillo, no ser el carpintero.
 
-Marketplace inmobiliario para Bolivia con tours 3D (Gaussian Splatting), búsqueda geoespacial y herramientas para agencias. Mercado inicial: Santa Cruz de la Sierra.
+SaaS B2B para agencias inmobiliarias de Bolivia: sitio web white-label con búsqueda geoespacial, tours 3D (Gaussian Splatting), gestión de listings, leads y analytics. Mercado inicial: Santa Cruz de la Sierra.
 
 ## Planificación
 
@@ -18,7 +18,7 @@ Next.js 15 (App Router) · Supabase (Postgres + PostGIS) · Better Auth · Cloud
 
 ```
 apps/
-  web/          # Next.js — marketplace + dashboard de agencias
+  web/          # Next.js — portales white-label + dashboard de agencias
 packages/
   ui/           # Componentes compartidos (shadcn/ui)
   eslint-config/
